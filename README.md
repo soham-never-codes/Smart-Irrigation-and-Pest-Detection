@@ -1,0 +1,2 @@
+# Smart-Irrigation-and-Pest-Detection
+Smart Irrigation and Pest Detection : Implemented an IoT-based precision agriculture  prototype using an Arduino with soil moisture, temperature, and humidity sensors for  automated irrigation scheduling, and integrated an ESP32-CAM with onboard image processing for real-time pest detection and instant alert notifications. 
